@@ -68,3 +68,8 @@ Lowering the alert cutoff on the validation set from `0.50` to `0.35` boosts rec
 ├── Industry_4.0_Supplier_Risk_v2.ipynb       # Full Google Colab notebook with EDA, tests & plots
 ├── supplier_risk_classification.py           # Standalone reproducible Python pipeline
 └── README.md                                 # Project documentation
+
+
+Run Locally
+pip install numpy pandas scipy scikit-learn matplotlib seaborn
+python supplier_risk_classification.py
